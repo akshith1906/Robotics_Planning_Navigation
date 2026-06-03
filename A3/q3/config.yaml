@@ -1,0 +1,36 @@
+K: 0 # number of candidate rollouts
+N: 0 # planning horizon (steps)
+sigma: [ 0, 0 ] # noise std for controls
+safety_margin: 0 # obstacle avoidance clearance [m]
+temperature: 0 # softmax temperature (exploration)
+momentum: 0 # moving average
+obs_safety_cc: 0 # safety margin for collision cone [m]
+
+v_bounds: [ 0, 0 ]
+omega_bounds: [ 0, 0 ]
+a_bounds: [ 0, 0 ]
+alpha_bounds: [ 0, 0 ]
+
+obs_max_speed: 0 # must be >= 0.5 m/s
+
+# ---- DO NOT TAMPER ----
+robot_radius: 0.5
+
+dt: 0.1
+map_bounds: [ 0.0, 30.0 ]
+goal_reach: 0.8
+max_steps: 800
+
+start_pose: [ 1.0, 1.0, 0.0, 0.0, 0.0 ] # [x, y, theta, v, omega]
+
+output:
+  save_animation: true
+  animation_path: ../assets/q3/q3.gif
+
+num_elites: 500
+
+visualization:
+  xlim: [ 0.0, 32.0 ]
+  ylim: [ 0.0, 32.0 ]
+  interval: 80
+  fps: 20

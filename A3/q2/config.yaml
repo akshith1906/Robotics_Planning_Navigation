@@ -1,0 +1,17 @@
+obs_safety_cc: 0  # safety margin added to combined radii for VO [m]
+obs_max_speed: 5.0  # must be >= 0.5 m/s
+
+# ---- DO NOT TAMPER ----
+dt: 0.1
+max_steps: 300
+map_bounds: [0.0, 30.0]
+
+output:
+  save_animation: true
+  animation_path: ../assets/q2/q2.gif
+
+visualization:
+  xlim: [0.0, 32.0]
+  ylim: [0.0, 32.0]
+  interval: 80
+  fps: 12

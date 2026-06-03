@@ -1,0 +1,10 @@
+settings:
+  output_dir: ../assets/q1
+  save_animation: true
+robot:
+  l1: 2.5
+  l2: 2.0
+mission:
+  start_theta: [3.14, 1.5]
+  target_xy: [2.25, 2.25]
+scene: "0"
