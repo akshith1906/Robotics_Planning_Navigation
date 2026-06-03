@@ -1,0 +1,56 @@
+settings:
+  output_dir: ../assets/results
+  save_plot: true
+  save_animation: true
+
+visualization:
+  show_live: false
+  show_predictions: true
+  show_sensor_range: true
+
+mpc:
+  horizon: 6
+  max_obstacles: 6
+  slack_penalty: 3
+
+weights:
+  goal_position: 100.0
+  goal_heading: 15.0
+  control: 1.0
+  smoothness: 0.05
+  collision: 100000.0
+  velocity_reward: 0.25
+
+prm:
+  samples: 500
+  connection_radius: 2.5
+  mcr_penalty_weight: 100.0
+
+# ---- DO NOT TAMPER BELOW THIS LINE ----
+mpc_fixed:
+  dt: 0.1         # Used by simulator for physics integration
+
+sensor:
+  range: 1.0      # Radius within which the robot can "see" unmapped obstacles
+
+robot:
+  radius: 0.4     # [m]
+
+control:
+  v_min: -0.5
+  v_max: 2.0
+  omega_max: 1.5
+  a_max: 1.5
+  omega_dot_max: 2.0
+  safety_margin: 0.1
+
+simulation:
+  max_steps: 500
+  goal_threshold: 0.25
+  replan_timeout_steps: 100
+
+waypoints:
+  - [1.5, 1.5]
+  - [19.0, 4.0]
+  - [3.25, 16.0]
+  - [16.0, 16.0]

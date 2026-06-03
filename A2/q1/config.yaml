@@ -1,0 +1,19 @@
+settings:
+  output_dir: results
+  save_plot: true
+  save_animation: true
+
+prm:
+  samples: 1000
+  connection_radius: 2.5
+  mcr_penalty_weight: 50.0
+
+# ---- DO NOT TAMPER BELOW THIS LINE ----
+robot:
+  radius: 0.4
+
+waypoints:
+  - [1.5, 1.5]
+  - [19.0, 4.0]
+  - [3.25, 16.0]
+  - [16.0, 16.0]
