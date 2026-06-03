@@ -1,0 +1,28 @@
+horizon: 60
+
+adam:
+  alpha: 0.1 # Learning rate
+  beta1: 0.99 # Exponential decay rate for first moment
+  beta2: 0.9999 # Exponential decay rate for second moment
+  epsilon: 1e-8
+  max_iter: 1000
+
+weights:
+  smoothness: 50.0
+  collision: 500.0
+
+output:
+  save: True
+  fname: q1_sol.png
+
+# ---- DO NOT TAMPER BELOW PARAMS ----
+start_pose: [ -0.5, -0.5, 0 ]
+goal_pose: [ 1.0, 1.0, 0 ]
+
+obstacles:
+- [ -0.4, 0.1, 0.45 ]
+- [ 0.6, 0.0, 0.45 ]
+
+rod:
+  length: 0.7
+  radius: 0.05
